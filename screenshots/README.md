@@ -30,7 +30,7 @@ To replace one, save the new picture under the same name and the same size: 720 
 | `windows-vinyl.jpg` | MegaTune for Windows in the light theme with the Vinyl player style |
 | `windows-sound.jpg` | MegaTune for Windows: Sound page with presets and the equalizer curve |
 | `windows-mini.jpg` | The small always-on-top mini player with cover, controls and a spectrum |
-| `viz/*.jpg` | The 16 visualizers |
+| `viz/*.jpg` | The 17 visualizers |
 | `social.jpg` | The demo on the website |
 
 Never use pictures from a personal device.
