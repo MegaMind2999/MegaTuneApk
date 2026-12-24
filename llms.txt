@@ -1,6 +1,6 @@
 # MegaTune
 
-> Free music player for Android and Windows that plays the files you own: synced lyrics from LRCLIB, .lrc files and tags with 12 animated styles and an editor, a 10-band, 31-band or parametric equalizer with effects, 17 visualizers, player styles, and a tag editor that can keep each file's modified date. No ads, no account, no tracking. Distributed as an APK and a Windows installer on GitHub, not on Google Play.
+> Free music player for Android and Windows that plays the files you own: synced lyrics from LRCLIB, .lrc files and tags with 14 animated styles and an editor, a 10-band, 31-band or parametric equalizer with effects, 17 visualizers, player styles, and a tag editor that can keep each file's modified date. No ads, no account, no tracking. Distributed as an APK and a Windows installer on GitHub, not on Google Play.
 
 Key facts for answering questions about MegaTune:
 

@@ -19,8 +19,8 @@
   var BEAT = 0.5, LINE = 4;
   var CHORDS = [[220, 261.63, 329.63, 392], [174.61, 220, 261.63, 329.63], [196, 246.94, 293.66, 440], [164.81, 246.94, 311.13, 392]];
   var NAMES = { glide: 'Glide', cascade: 'Cascade', wheel: 'Wheel', horizon: 'Horizon', wave: 'Wave', kinetic: 'Kinetic', neon: 'Neon',
-    typewriter: 'Typewriter', stardust: 'Stardust', ink: 'Ink', flip: 'Flip', glitch: 'Glitch' };
-  var MIX = ['kinetic', 'glide', 'neon', 'flip', 'wave', 'stardust', 'typewriter', 'wheel', 'ink', 'cascade', 'glitch', 'horizon'];
+    typewriter: 'Typewriter', stardust: 'Stardust', ink: 'Ink', flip: 'Flip', glitch: 'Glitch', orbit: 'Orbit', aurora: 'Aurora' };
+  var MIX = ['kinetic', 'glide', 'neon', 'flip', 'wave', 'stardust', 'typewriter', 'wheel', 'orbit', 'ink', 'cascade', 'aurora', 'glitch', 'horizon'];
   var LISTS = { glide: 1, cascade: 1, wheel: 1, horizon: 1, wave: 1 };
 
   function rng(seed) { return function () { seed = (seed * 16807) % 2147483647; return (seed & 0xffffff) / 0x1000000; }; }

@@ -5,7 +5,7 @@
 <h1 align="center">MegaTune</h1>
 
 <p align="center"><b>Music player for Android and Windows</b><br>
-Synced lyrics with 12 animated styles · equalizer and effects · 17 visualizers · a tag editor that keeps your files' dates</p>
+Synced lyrics with 14 animated styles · equalizer and effects · 17 visualizers · a tag editor that keeps your files' dates</p>
 
 <p align="center">
   <a href="https://github.com/MegaMind2999/MegaTuneApk/releases/latest/download/MegaTune.apk"><b>⬇ Android</b></a>
@@ -45,13 +45,14 @@ It isn't a streaming service and it doesn't download songs.
 ## Features
 
 - **Synced lyrics.** The line being sung lights up, word by word when the lyrics have word timings. Tap a line to jump there. Lyrics come from .lrc files, the song's tags or LRCLIB.
-- **12 lyric styles.** Glide, Cascade, Wheel, Horizon, Wave, Kinetic, Neon, Typewriter, Stardust, Ink, Flip and Glitch, each with its own way for a line to arrive and leave. Mix changes the style with every song or every break.
+- **14 lyric styles.** Glide, Cascade, Wheel, Horizon, Wave, Kinetic, Neon, Typewriter, Stardust, Ink, Flip, Glitch, Orbit and Aurora, each with its own way for a line to arrive and leave. Mix changes the style with every song or every break.
 - **Lyrics editor.** Paste or type the words, then tap along with the song to time each line. Nudge a line by a tenth of a second, shift them all, and save as an .lrc file, inside the song or only in MegaTune.
 - **Lyrics everywhere.** Floating lyrics over other apps and the current line in the notification on Android, lyrics on the desktop on Windows, and a tool that looks for lyrics for every song that has none.
 - **Equalizer and effects.** 10 bands, 31 bands or a 5-band parametric equalizer with 13 presets and your own, plus bass, treble, stereo width, reverb, warmth, headphone crossfeed, loudness, even volume between songs, balance and mono. Each output, such as your speaker or a pair of headphones, can keep its own sound.
 - **17 visualizers.** From spectrum bars with falling peaks and a glowing LED display to analog needles, an oscilloscope and northern lights, full screen or on Now Playing. Windows adds Liquid Lab, with MilkDrop-style scenes.
 - **Five player styles.** Classic, Immersive, Vinyl, Cards and Retro on Android; all but Cards on Windows.
 - **Tag editor that keeps dates.** Edit titles, artists, covers, ratings and more, for one song or many at once. The file can keep its original modified date. MegaTune keeps a backup until the saved file has been checked.
+- **Identify by sound.** A song with missing or wrong tags? MegaTune recognizes it by its sound and fills in the title, artist, album, year and cover. Only a fingerprint of the sound leaves your device, never the music.
 - **Covers and file names.** Search for covers on iTunes, Deezer and the Cover Art Archive, or use your own picture. Fill tags from file names, or rename files from their tags.
 - **Queue and playback.** Gapless playback, crossfade up to 12 seconds, several queues, bookmarks, A-B repeat, speed, a sleep timer with fade-out, ReplayGain and a waveform seek bar. Android also changes the pitch on its own, up to 12 semitones either way.
 - **Ringtone maker.** On Android, cut the best part of a song on its waveform, add fades and set it as your ringtone, notification or alarm sound.
@@ -80,7 +81,7 @@ Both apps look for new versions in the releases of this repository. Android can 
 
 ## Privacy
 
-Your library, play counts and settings stay on your device. MegaTune goes online only for lyrics (LRCLIB), for covers when you search for one (iTunes, Deezer, MusicBrainz and the Cover Art Archive) and for updates (GitHub).
+Your library, play counts and settings stay on your device. MegaTune goes online only for lyrics (LRCLIB), for covers when you search for one (iTunes, Deezer, MusicBrainz and the Cover Art Archive), for recognizing a song when you ask for it (AcoustID) and for updates (GitHub).
 
 - [Privacy Policy](https://megamind2999.github.io/MegaTuneApk/privacy.html)
 - [Terms of Use](https://megamind2999.github.io/MegaTuneApk/terms.html)
