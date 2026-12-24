@@ -74,7 +74,7 @@ Download the APK on your phone and open it. If Android asks, allow your browser 
 
 ### How do I install it on Windows?
 
-Download MegaTune-Setup.exe on Windows 10 or 11 (64-bit) and run it. You can install it just for you or for everyone on the PC.
+Download MegaTune-Setup.exe on Windows 10 or 11 (64-bit) and run it. You can install it just for you or for everyone on the PC. Windows may say it doesn't know the publisher, because the installer has no paid certificate; press More info, then Run anyway.
 
 ### How do updates work?
 

@@ -73,7 +73,7 @@ It isn't a streaming service and it doesn't download songs.
 **Windows**
 
 1. Download [**MegaTune-Setup.exe**](https://github.com/MegaMind2999/MegaTuneApk/releases/latest/download/MegaTune-Setup.exe) (Windows 10/11 x64).
-2. Run it and choose to install for just you or for all users.
+2. Run it and choose to install for just you or for all users. If Windows says it doesn't know the publisher (the installer has no paid certificate), press More info, then Run anyway.
 3. Pick the folders your music is in.
 
 Both apps look for new versions in the releases of this repository. Android can install them by itself; on Windows you press Update now.
