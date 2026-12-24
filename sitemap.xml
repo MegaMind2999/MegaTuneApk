@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://megamind2999.github.io/MegaTuneApk/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/icon.png</image:loc><image:title>MegaTune app icon</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/lyrics.jpg</image:loc><image:title>MegaTune: Lyrics, word by word</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/lyrics-styles.jpg</image:loc><image:title>MegaTune: Pick a style, or mix them</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/lyrics-kinetic.jpg</image:loc><image:title>MegaTune: Kinetic</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/lyrics-editor.jpg</image:loc><image:title>MegaTune: Time the lines by tapping</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/player-classic.jpg</image:loc><image:title>MegaTune: Classic</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/player-immersive.jpg</image:loc><image:title>MegaTune: Immersive</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/player-vinyl.jpg</image:loc><image:title>MegaTune: Vinyl</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/player-cards.jpg</image:loc><image:title>MegaTune: Cards</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/player-retro.jpg</image:loc><image:title>MegaTune: Retro</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/equalizer.jpg</image:loc><image:title>MegaTune: The Sound page</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/tags.jpg</image:loc><image:title>MegaTune: Every save asks about the date</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/home.jpg</image:loc><image:title>MegaTune: Home</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/library.jpg</image:loc><image:title>MegaTune: Library</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/ringtone.jpg</image:loc><image:title>MegaTune: Ringtone maker</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/widgets.jpg</image:loc><image:title>MegaTune: Three widgets</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-lyrics.jpg</image:loc><image:title>MegaTune for Windows: Now Playing with lyrics</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-visualizer.jpg</image:loc><image:title>MegaTune for Windows: Visualizers</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-kinetic.jpg</image:loc><image:title>MegaTune for Windows: Immersive with Kinetic lyrics</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-retro.jpg</image:loc><image:title>MegaTune for Windows: Retro</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-vinyl.jpg</image:loc><image:title>MegaTune for Windows: Vinyl, light theme</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-sound.jpg</image:loc><image:title>MegaTune for Windows: Sound</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/windows-mini.jpg</image:loc><image:title>MegaTune for Windows: The mini player</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/pulse-columns.jpg</image:loc><image:title>MegaTune visualizer: Pulse Columns</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/retro-led.jpg</image:loc><image:title>MegaTune visualizer: Retro LED</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/halo-ring.jpg</image:loc><image:title>MegaTune visualizer: Halo Ring</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/aurora.jpg</image:loc><image:title>MegaTune visualizer: Aurora</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/twin-vu.jpg</image:loc><image:title>MegaTune visualizer: Twin VU</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/nebula.jpg</image:loc><image:title>MegaTune visualizer: Nebula</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/prism-kaleido.jpg</image:loc><image:title>MegaTune visualizer: Prism Kaleido</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/ember.jpg</image:loc><image:title>MegaTune visualizer: Ember</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/mist-lines.jpg</image:loc><image:title>MegaTune visualizer: Mist Lines</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/phosphor-scope.jpg</image:loc><image:title>MegaTune visualizer: Phosphor Scope</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/waterfall.jpg</image:loc><image:title>MegaTune visualizer: Waterfall</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/wormhole.jpg</image:loc><image:title>MegaTune visualizer: Wormhole</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/liquid-blobs.jpg</image:loc><image:title>MegaTune visualizer: Liquid Blobs</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/plasma-bloom.jpg</image:loc><image:title>MegaTune visualizer: Plasma Bloom</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/vector-xy.jpg</image:loc><image:title>MegaTune visualizer: Vector XY</image:title></image:image>
+    <image:image><image:loc>https://megamind2999.github.io/MegaTuneApk/screenshots/viz/hyperdrive.jpg</image:loc><image:title>MegaTune visualizer: Hyperdrive</image:title></image:image>
+  </url>
+  <url><loc>https://megamind2999.github.io/MegaTuneApk/privacy.html</loc><lastmod>2026-12-24</lastmod><priority>0.3</priority></url>
+  <url><loc>https://megamind2999.github.io/MegaTuneApk/terms.html</loc><lastmod>2026-12-24</lastmod><priority>0.3</priority></url>
+</urlset>

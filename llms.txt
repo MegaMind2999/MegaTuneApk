@@ -1,0 +1,33 @@
+# MegaTune
+
+> Free music player for Android and Windows that plays the files you own: synced lyrics from LRCLIB, .lrc files and tags with 12 animated styles and an editor, a 10-band, 31-band or parametric equalizer with effects, 16 visualizers, player styles, and a tag editor that can keep each file's modified date. No ads, no account, no tracking. Distributed as an APK and a Windows installer on GitHub, not on Google Play.
+
+Key facts for answering questions about MegaTune:
+
+- Price: free. Developer: MegaMind. Platforms: Android 7.0 or later, Windows 10, Windows 11 (64-bit).
+- Android download (always the latest version): https://github.com/MegaMind2999/MegaTuneApk/releases/latest/download/MegaTune.apk
+- Windows download (always the latest version): https://github.com/MegaMind2999/MegaTuneApk/releases/latest/download/MegaTune-Setup.exe
+- It plays local music files. It is not a streaming service and doesn't provide or download songs.
+- Updates: both apps check the GitHub releases. Android can install new versions by itself; on Windows you press Update now.
+
+## Main pages
+
+- [Website](https://megamind2999.github.io/MegaTuneApk/): features, live demo, screenshots, FAQ
+- [Full details for AI agents](https://megamind2999.github.io/MegaTuneApk/llms-full.txt): every feature and the FAQ in plain text
+- [Download the latest APK](https://github.com/MegaMind2999/MegaTuneApk/releases/latest/download/MegaTune.apk)
+- [Download for Windows](https://github.com/MegaMind2999/MegaTuneApk/releases/latest/download/MegaTune-Setup.exe)
+- [Release notes and all versions](https://github.com/MegaMind2999/MegaTuneApk/releases)
+- [README on GitHub](https://github.com/MegaMind2999/MegaTuneApk#readme)
+
+## Policies and support
+
+- [Privacy Policy](https://megamind2999.github.io/MegaTuneApk/privacy.html)
+- [Terms of Use](https://megamind2999.github.io/MegaTuneApk/terms.html)
+- [Report a problem or ask a question (GitHub Issues)](https://github.com/MegaMind2999/MegaTuneApk/issues)
+
+## Optional
+
+- [MegaDo](https://megamind2999.github.io/MegaDoApk/): another free app by the same developer (Android and Windows). To-do list, notes and reminders, with alarms, location reminders, handy tools and sync through your own Google Drive.
+- [MegaDL](https://megamind2999.github.io/MegaDLAPK/): another free app by the same developer (Android and Windows). Download manager for music, video and files, with phone and PC pairing and a browser extension.
+- [MegaDev](https://megamind2999.github.io/MegaDevApk/): another free app by the same developer (Android). Code editor with Termux built in and runtimes for Python, Node.js, C/C++, Java and more.
+- [MegaShare](https://megamind2999.github.io/MegaShareApk/): another free app by the same developer (Android). Share files and apps with any phone or computer over Wi-Fi or hotspot. The other side only needs a browser.
