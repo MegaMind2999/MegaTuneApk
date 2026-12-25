@@ -56,13 +56,14 @@ It isn't a streaming service and it doesn't download songs.
 - **Covers and file names.** Search for covers on iTunes, Deezer and the Cover Art Archive, or use your own picture. Fill tags from file names, or rename files from their tags.
 - **Queue and playback.** Gapless playback, crossfade up to 12 seconds, several queues, bookmarks, A-B repeat, speed, a sleep timer with fade-out, ReplayGain and a waveform seek bar. Android also changes the pitch on its own, up to 12 semitones either way.
 - **Ringtone maker.** On Android, cut the best part of a song on its waveform, add fades and set it as your ringtone, notification or alarm sound.
-- **Widgets.** Three Android home-screen widgets: the cover with controls, a slim strip, and a player that shows what comes next.
+- **Widgets.** Three Android home-screen widgets: the cover with controls, a slim strip, and a player that shows what comes next. Hold the icon to shuffle, play your favorites or your last station, and play or pause from the quick settings.
 - **Library.** Browse by songs, albums, artists, genres, folders, composers and years, and leave out folders you don't want in there. Search finds songs by title, artist, album or a line of their lyrics.
 - **Playlists and smart playlists.** Make your own playlists and move them as M3U files. Smart playlists fill themselves from rules you set, such as rating, genre, year or how often you played a song.
 - **Listening stats.** See your top songs, artists and albums and how long you listened. The numbers are counted on your device and stay there.
 - **Windows app.** Always-on-top mini player, media keys, buttons on the taskbar, a tray icon, global hotkeys and folders that are watched for new songs.
 - **Phone and PC sync.** Favorites, playlists, stars, play counts, lyrics and radio stations go both ways over your own Wi-Fi, encrypted and only when you start it.
-- **Online radio.** Truck and sim stations, Arabic, English, Spanish, French, Russian and many more, sorted by type and language. Add your own stations, keep favorites, and see the song that's playing when the station says it.
+- **Online radio.** Truck and sim stations, Arabic, English, Spanish, French, Russian and many more, sorted by type and language. Add your own stations, keep favorites, and see the song that's playing when the station says it. Record what's on, each song in its own named file when the station sends the name.
+- **Your year in music.** Your top songs, artists, hours and more as animated cards. Share them as pictures, or as a video that plays the part you pick of your most played song.
 - **Sing-along.** One switch under the lyrics turns the vocals down in stereo songs, as far as you like.
 - **Mood Square.** MegaTune listens to your songs and sorts them by tempo and energy on a square. Drag across the colors to get a mix that follows your way.
 - **Themes.** 16 accent colours with matching app icons on Android, light, dark and AMOLED modes, and animated backgrounds.
