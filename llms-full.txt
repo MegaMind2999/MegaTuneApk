@@ -30,6 +30,10 @@
 - Playlists and smart playlists: Make your own playlists and move them as M3U files. Smart playlists fill themselves from rules you set, such as rating, genre, year or how often you played a song.
 - Listening stats: See your top songs, artists and albums and how long you listened. The numbers are counted on your device and stay there.
 - Windows app: Always-on-top mini player, media keys, buttons on the taskbar, a tray icon, global hotkeys and folders that are watched for new songs.
+- Phone and PC sync: Favorites, playlists, stars, play counts, lyrics and radio stations go both ways over your own Wi-Fi, encrypted and only when you start it.
+- Online radio: Truck and sim stations, Arabic, English, Spanish, French, Russian and many more, sorted by type and language. Add your own stations, keep favorites, and see the song that's playing when the station says it.
+- Sing-along: One switch under the lyrics turns the vocals down in stereo songs, as far as you like.
+- Mood Square: MegaTune listens to your songs and sorts them by tempo and energy on a square. Drag across the colors to get a mix that follows your way.
 - Themes: 16 accent colours with matching app icons on Android, light, dark and AMOLED modes, and animated backgrounds.
 
 ## What goes online
@@ -37,7 +41,9 @@
 - Lyrics (LRCLIB): The title, artist, album and length of a song that has no lyrics yet, or the words you type into the lyrics search. On Android this happens by itself on Wi-Fi unless you change it (off, Wi-Fi or always); on Windows it can be turned off. Lyrics you publish and mistakes you report are sent only when you press the button.
 - Covers (iTunes, Deezer, MusicBrainz and the Cover Art Archive): The artist and the album or song name, only when you search for a cover.
 - Song recognition (AcoustID): A fingerprint of the sound and the song's length, only when you press Identify by sound. The music itself is never sent. AcoustID may ask you to connect a free account.
+- Online radio (the stations and Radio Browser): The station you play sees a connection like any other listener's. The language, type or words you pick on the Radio page go to the Radio Browser directory.
 - Updates (GitHub): A check for a new version, once a day on Android and every 12 hours on Windows, and the download of it. On Android also our other apps, if you press Install next to one of them.
+- Sync between phone and PC stays in your own network and doesn't use the internet.
 - Nothing else. There is no account, no analytics and no MegaTune server.
 
 ## FAQ
@@ -68,7 +74,7 @@ It's optional. With it, MegaTune can read and save .lrc files next to your songs
 
 ### Does it work offline?
 
-Yes. Playing, the equalizer, visualizers, tags and saved lyrics all work without internet. Only finding new lyrics, searching for covers and updates need a connection.
+Yes. Playing, the equalizer, visualizers, tags and saved lyrics all work without internet. Only finding new lyrics, searching for covers, recognizing songs, online radio and updates need a connection.
 
 ### How do I install it on Android?
 

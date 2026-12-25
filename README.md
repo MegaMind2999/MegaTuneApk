@@ -61,6 +61,10 @@ It isn't a streaming service and it doesn't download songs.
 - **Playlists and smart playlists.** Make your own playlists and move them as M3U files. Smart playlists fill themselves from rules you set, such as rating, genre, year or how often you played a song.
 - **Listening stats.** See your top songs, artists and albums and how long you listened. The numbers are counted on your device and stay there.
 - **Windows app.** Always-on-top mini player, media keys, buttons on the taskbar, a tray icon, global hotkeys and folders that are watched for new songs.
+- **Phone and PC sync.** Favorites, playlists, stars, play counts, lyrics and radio stations go both ways over your own Wi-Fi, encrypted and only when you start it.
+- **Online radio.** Truck and sim stations, Arabic, English, Spanish, French, Russian and many more, sorted by type and language. Add your own stations, keep favorites, and see the song that's playing when the station says it.
+- **Sing-along.** One switch under the lyrics turns the vocals down in stereo songs, as far as you like.
+- **Mood Square.** MegaTune listens to your songs and sorts them by tempo and energy on a square. Drag across the colors to get a mix that follows your way.
 - **Themes.** 16 accent colours with matching app icons on Android, light, dark and AMOLED modes, and animated backgrounds.
 
 ## Install
@@ -81,7 +85,7 @@ Both apps look for new versions in the releases of this repository. Android can 
 
 ## Privacy
 
-Your library, play counts and settings stay on your device. MegaTune goes online only for lyrics (LRCLIB), for covers when you search for one (iTunes, Deezer, MusicBrainz and the Cover Art Archive), for recognizing a song when you ask for it (AcoustID) and for updates (GitHub).
+Your library, play counts and settings stay on your device. MegaTune goes online only for lyrics (LRCLIB), for covers when you search for one (iTunes, Deezer, MusicBrainz and the Cover Art Archive), for recognizing a song when you ask for it (AcoustID), for online radio when you use it (the stations and the Radio Browser directory) and for updates (GitHub). Sync between your phone and PC stays in your own network and starts only when you start it.
 
 - [Privacy Policy](https://megamind2999.github.io/MegaTuneApk/privacy.html)
 - [Terms of Use](https://megamind2999.github.io/MegaTuneApk/terms.html)
