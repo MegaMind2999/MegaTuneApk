@@ -63,6 +63,7 @@ It isn't a streaming service and it doesn't download songs.
 - **Windows app.** Always-on-top mini player, media keys, buttons on the taskbar, a tray icon, global hotkeys and folders that are watched for new songs.
 - **Phone and PC sync.** Favorites, playlists, stars, play counts, lyrics and radio stations go both ways over your own Wi-Fi, encrypted and only when you start it.
 - **Online radio.** Truck and sim stations, Arabic, English, Spanish, French, Russian and many more, sorted by type and language. Add your own stations, keep favorites, and see the song that's playing when the station says it. Record what's on, each song in its own named file when the station sends the name.
+- **Lyrics to share.** Pick the lines you like and share them as a picture or as a video with that part of the song: eight styles, with the words lighting up as they are sung.
 - **Your year in music.** Your top songs, artists, hours and more as animated cards. Share them as pictures, or as a video that plays the part you pick of your most played song.
 - **Sing-along.** One switch under the lyrics turns the vocals down in stereo songs, as far as you like.
 - **Mood Square.** MegaTune listens to your songs and sorts them by tempo and energy on a square. Drag across the colors to get a mix that follows your way.
