@@ -178,7 +178,7 @@ html:not(.js) .needs-js { display: none !important; }
 /* Windows */
 .desk { display: grid; grid-template-columns: repeat(6, 1fr); gap: 22px; margin-top: 44px; } .desk .zoom { grid-column: span 2; } .desk .zoom:first-child, .desk .zoom:nth-child(2) { grid-column: span 3; }
 .desk .zoom img { border-radius: 12px; }
-.mini { display: grid; grid-template-columns: 1fr minmax(0, 480px); gap: 24px 56px; align-items: center; margin-top: 64px; } .mini .zoom img { border-radius: 16px; } .mini p { color: var(--muted); margin-top: 10px; }
+.mini { display: grid; grid-template-columns: 1fr minmax(0, 480px); gap: 24px 56px; align-items: center; margin-top: 64px; } .mini .zoom img { border-radius: 16px; } .mini p { color: var(--muted); margin-top: 10px; } .mini p + h3 { margin-top: 28px; }
 @media (max-width: 860px) { .desk { grid-template-columns: 1fr; } .desk .zoom, .desk .zoom:first-child, .desk .zoom:nth-child(2) { grid-column: auto; } .mini { grid-template-columns: 1fr; } }
 
 /* Privacy */
